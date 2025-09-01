@@ -14,7 +14,7 @@
 ### 🛠️ Tech Stack  
 **Languages & Frameworks:** Java, Spring Boot, REST API, Microservices  
 **Databases:** MySQL, Oracle  
-**Tools & Platforms:** Git, Linux 
+**Tools & Platforms:** Git, Linux             
 **Other Interests:** System Design, API Optimization, Cloud Basics  
 
 ---
