@@ -21,6 +21,6 @@
 
 ### 📬 Get in Touch  
 - Email: **deepaarul132@gmail.com**  
-- LinkedIn: [linkedin.com/in/deepaarul](https://linkedin.com/in/deepaarul)  
+- LinkedIn: [linkedin.com/in/deepaarul](https://linkedin.com/in/deepaarul1)  
 
 
